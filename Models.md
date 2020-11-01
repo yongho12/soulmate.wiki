@@ -25,7 +25,7 @@ status : searching, dating, reported
 category : personality, ideal partners
 questions : hobby, characters, preference
 
-# Useranswers
+# Answers
 
 | key           | value    | Misc         |
 | ------------- |:--------:| ------------:|
