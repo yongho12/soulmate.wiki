@@ -40,7 +40,7 @@ questions : hobby, characters, preference
 | ------------- |:--------:| ------------:|
 | id            | int      | NOT NULL     |
 | requestor     | int      | NOT NULL, FK |
-| receipient    | int      | NOT NULL, FK |
+| recipient     | int      | NOT NULL, FK |
 | status        | int      | NOT NULL     |
 
 status: pending, accept, reject
