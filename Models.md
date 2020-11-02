@@ -65,3 +65,12 @@ status: dating, blocked
 | bestie        | int      | NOT NULL, FK |
 | status        | int      | NOT NULL     |
 | time          | time     | NOT NULL     |
+
+
+#Rules 
+| key           | value    | Misc         |
+| ------------- |:--------:| ------------:|
+| id            | int      | NOT NULL     |
+
+Rules is for matching logics
+
