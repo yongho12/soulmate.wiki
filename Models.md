@@ -16,14 +16,23 @@ status : searching, dating, reported
 
 # Questions
 
-| key           | value    | Misc         |
-| ------------- |:--------:| ------------:|
-| id            | int      | NOT NULL     |
-| questions     |  char(300)      | NOT NULL |
-| category  | int      | NOT NULL |
+| key           | value           | Misc         |
+| ------------- |:------------:   | ------------:|
+| id            | int             | NOT NULL     |
+| questions     |  char(300)      | NOT NULL     |
+| category      | int             | NOT NULL     |
 
 category : personality, ideal partners
 questions : hobby, characters, preference
+
+# Examples
+
+| key           | value    | Misc         |
+| ------------- |:--------:| ------------:|
+| id            | int      | NOT NULL     |
+| question_id   | int      | NOT NULL     |
+| example       | char(300)| NOT NULL     |
+
 
 # Answers
 
