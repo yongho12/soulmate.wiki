@@ -34,23 +34,34 @@ questions : hobby, characters, preference
 | question_id   | int      | NOT NULL, FK |
 | answer        | int      | NOT NULL     |
 
-# Favorites
+# Asks
 
 | key           | value    | Misc         |
 | ------------- |:--------:| ------------:|
 | id            | int      | NOT NULL     |
-| user_id       | int      | NOT NULL, FK |
-| restaurant_id | int      | NOT NULL, FK |
+| requestor     | int      | NOT NULL, FK |
+| receipient    | int      | NOT NULL, FK |
+| status        | int      | NOT NULL     |
 
-# Restaurants
+status: pending, accept, reject
+
+# Relations
 
 | key           | value    | Misc         |
 | ------------- |:--------:| ------------:|
 | id            | int      | NOT NULL     |
-| name          | char(50) | NOT NULL     |
-| address       | char(200)| NOT NULL     |
-| city          | char(20) | NOT NULL     |
-| state         | char(20) | NOT NULL     |
-| avg_rating    | float(1) | NOT NULL     |
-| min_price     | int      | NOT NULL     |
-| max_price     | int      | NOT NULL     |
+| user          | int      | NOT NULL, FK |
+| bestie        | int      | NOT NULL, FK |
+| status        | int      | NOT NULL     |
+
+status: dating, blocked
+
+# Relationhistoriy
+
+| key           | value    | Misc         |
+| ------------- |:--------:| ------------:|
+| id            | int      | NOT NULL     |
+| user          | int      | NOT NULL, FK |
+| bestie        | int      | NOT NULL, FK |
+| status        | int      | NOT NULL     |
+| time          | time     | NOT NULL     |
