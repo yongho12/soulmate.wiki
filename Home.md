@@ -1,1 +1,1 @@
-Welcome to the soulmate wiki!
+Welcome to the Finding Bestie wiki!
